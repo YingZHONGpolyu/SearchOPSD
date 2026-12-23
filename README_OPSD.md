@@ -2,7 +2,7 @@
 
 本项目在 Search-R1 的 GRPO checkpoint 上执行一轮 OPSD：用冻结策略采集检索轨迹，从同一问题的轨迹中构造蒸馏对，训练 LoRA，再按验证集 Exact Match（EM）选择 adapter 并合并权重。当前入口使用 Qwen2.5-3B **Base** 的 `global_step_250`；这里的 250 是上游 checkpoint 编号。
 
-## 在 11_Server_Ugreen 上运行
+## 在服务器上运行
 
 从项目根目录执行，使用已有的 `verl` conda 环境和本地模型、数据。启动前确认 GPU 0–7 可用，且 W&B 已登录（控制器使用在线模式）。
 
